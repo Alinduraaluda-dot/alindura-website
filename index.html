@@ -11,7 +11,13 @@ a{color:var(--navy)}img,video{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
-header img{height:42px;width:auto}
+header .brand img{height:50px;width:auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .bt{display:flex;flex-direction:column;line-height:1.05}
+.brand .bt b{font-size:26px;letter-spacing:.14em;color:var(--navy);font-weight:800}
+.brand .bt span{font-size:12.5px;letter-spacing:.2em;color:var(--teal);font-weight:700;margin-top:4px}
+.brand.inv img{height:44px}.brand.inv .bt b{color:#fff;font-size:22px}.brand.inv .bt span{color:#7fd3d3}
+@media(max-width:560px){.brand .bt b{font-size:19px}.brand .bt span{font-size:10px;letter-spacing:.14em}header .brand img{height:40px}}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
 nav a{padding:8px 12px;border-radius:8px;text-decoration:none;font-size:15px;color:var(--navy)}
 nav a:hover{background:var(--tint)}
@@ -92,7 +98,7 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style></head><body>
 <div class="emerg" role="note"><b>Emergency today?</b> Call <a href="tel:999">999</a> or <a href="tel:112">112</a>. Alindura Emergency Hospitals is a planned hospital and is not yet open to patients.</div>
-<header><div class="wrap"><a href="#top"><img src="media/logo.svg" alt="Alindura Emergency Hospitals"></a>
+<header><div class="wrap"><a href="#top" class="brand" aria-label="Alindura Emergency Hospitals, home"><img src="media/icon.svg" alt="" width="45" height="50"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></a>
 <nav aria-label="Main"><a href="#vision">Vision</a><a href="#services">Services</a><a href="#free">Free care</a><a href="#video">Walkthrough</a><a href="#phases">Phases</a><a href="#donor">Our donor</a><a href="#visitors">Visitors</a><a href="#partner">Partner with us</a></nav></div></header>
 <main id="top">
 <div class="hero"><div class="wrap grid"><div>
@@ -220,10 +226,10 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 </form>
 <div id="contact" style="margin-top:22px"></div></div></div></section>
 </main>
-<footer><div class="wrap"><img src="media/logo.svg" alt="" style="height:34px;filter:brightness(0) invert(1);margin-bottom:10px"><p>Alindura Emergency Hospitals is a planned hospital. Pictures and the video are concept illustrations, not an architect's design. Costs, timelines and clinical service lists are draft estimates that are still to be verified and approved. Nothing on this page is medical advice. In an emergency call 999 or 112.</p><p>&copy; <span id="yr"></span> Alindura Emergency Hospitals</p></div></footer>
+<footer><div class="wrap"><div class="brand inv" style="margin-bottom:12px"><img src="media/icon.svg" alt="" width="40" height="44"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></div><p>Alindura Emergency Hospitals is a planned hospital. Pictures and the video are concept illustrations, not an architect's design. Costs, timelines and clinical service lists are draft estimates that are still to be verified and approved. Nothing on this page is medical advice. In an emergency call 999 or 112.</p><p>&copy; <span id="yr"></span> Alindura Emergency Hospitals</p></div></footer>
 <script>
 /* EDIT THESE: leave blank to hide a line. */
-var CONFIG={contactName:"",phone:"",email:"",donate:"",address:"",alivicUrl:"https://script.google.com/macros/s/AKfycbxT6UY0DXHw0WchWlfIg6ZJLixwfZGSad1S6YeF_gnT5cJQbjB94Rj3por7OBZQBxd4Dw/exec",inquiryUrl:""};
+var CONFIG={contactName:"",phone:"",email:"",donate:"",address:"",alivicUrl:"",inquiryUrl:""};
 /* inquiryUrl: where partner inquiries are sent (the Alivic web app address ending /exec). If blank, alivicUrl is used. */
 /* alivicUrl: the Alivic web app address (ends /exec) to show live donation totals. Leave blank to hide. */
 var NARR=[[0, "Welcome to Alindura Emergency Hospitals: a planned fifteen hundred bed referral hospital in Kenya."], [7, "The site covers fifty acres and will be built in four phases over about eight years. Teal roofs are phase one, blue is phase two, and violet is phase three."], [19, "Visitors arrive by the main entrance road, into a plaza with administration, pharmacy, training and health records. Parking sits on both sides."], [34, "At the heart is a large outpatient reception that refers patients to every department, beside the clinics, the eye and dental centre, and free check-ups."], [42, "The emergency and trauma centre is open around the clock, with an ambulance bay, resuscitation, a trauma theatre, and the blood transfusion unit next door."], [52, "Four helipads let medical helicopters hand patients straight to the hospital, close to the ambulance and helicopter base, so that help reaches people faster, and no one dies because help came too late."], [68, "The cardiac and telemedicine centre will install and provide state-of-the-art devices to patients at risk of life-threatening conditions, such as a heart attack. The devices monitor them around the clock, and if a reading turns dangerous, the hospital is alerted at once and an ambulance or helicopter is sent."], [86, "The mortuary and forensic wing has its own discreet access, away from the wards and public routes, with private space for grieving families."], [96, "The cancer centre offers every service completely free of charge: screening, tests, chemotherapy, radiotherapy, surgery, medicines and palliative care, so no patient is turned away for money."], [108, "The infectious disease research centre is fenced and set apart, with biosafety laboratories."], [114, "Next: the mental health wing in gardens, the renal and diabetes unit, the central laundry, and the power, water and oxygen plant."], [125, "Staff live nearby in the welfare village: homes, a gym, supermarket, canteen, school and sports field."], [132, "Concept illustration only. Together, we can build a hospital where no one dies because help came too late or cost too much."]];
