@@ -67,6 +67,7 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 <main id="top">
 <div class="hero"><div class="wrap grid"><div>
 <h1>No one should die because help came too late or cost too much.</h1>
+<p><i>In Alindura Emergency Hospital, we are a community.</i></p>
 <p>A planned 1,500-bed referral hospital in Kenya, with an emergency air ambulance, free deliveries, free cancer care, free public check-ups, mental health and telemedicine.</p>
 <div class="btns"><a class="btn solid" href="#video">Watch the walkthrough</a><a class="btn" href="#partner">Be part of this vision</a></div></div>
 <img src="media/hospital_aerial.jpg" alt="Concept illustration: aerial view of the planned Alindura hospital campus with four helipads" width="1800" height="1125"></div></div>
@@ -74,6 +75,7 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 <div class="stat"><b>1,500</b><span>beds, built in phases</span></div><div class="stat"><b>50 acres</b><span>in Kenya</span></div><div class="stat"><b>4</b><span>helipads for air ambulance</span></div><div class="stat"><b>~8 years</b><span>in 4 phases</span></div></div></div>
 
 <section id="vision"><div class="wrap"><h2>Our vision</h2>
+<p class="lead" style="font-style:italic;color:var(--navy)">In Alindura Emergency Hospital, we are a community.</p>
 <p class="lead">A community where no one dies because help came too late or cost too much. We will provide rapid emergency response, modern specialist care and compassionate maternal, cancer and mental health services, supported by technology that reaches patients wherever they are.</p>
 <div class="cards">
 <div class="card"><h3>Late ambulances</h3><p>Trauma victims die when ambulances arrive late or roads are congested. Our road and air ambulances aim to cut that time.</p></div>
@@ -100,12 +102,16 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 <div class="card"><h3>Telemedicine</h3><p>Video consultations with specialists, remote follow-up and monitoring devices for patients at risk.</p></div>
 <div class="card"><h3>Maternity and newborn</h3><p>Delivery suites, theatre and neonatal intensive care.</p></div>
 <div class="card"><h3>Cancer centre</h3><p>Screening, chemotherapy, surgery, radiotherapy, palliative care and counselling.</p></div>
+<div class="card"><h3>Heart surgery</h3><p>Bypass, valve repair and replacement, congenital heart repair, aortic surgery and rhythm devices, with a heart team and cardiac intensive care.</p></div>
+<div class="card"><h3>Brain and spine surgery</h3><p>Tumours, blood clots, aneurysms, shunts and spine operations, with a brain team, neuro intensive care and MRI.</p></div>
+<div class="card"><h3>All types of surgery</h3><p>General, orthopaedic, obstetric and gynaecological, urological, ENT, eye, paediatric, plastic and burns, vascular, dental, cancer, emergency and day-case surgery.</p></div>
+<div class="card"><h3>MRI scanning</h3><p>MRI of the brain, spine, joints, heart and abdomen, alongside CT, X-ray, ultrasound and mammography.</p></div>
 <div class="card"><h3>Cardiac care</h3><p>Cardiac clinic, ECG, echocardiography and remote monitoring.</p></div>
 <div class="card"><h3>Eye and dental centre</h3><p>Eye and dental clinics in one building so patients can have both checks in one visit.</p></div>
 <div class="card"><h3>Mental health</h3><p>Psychiatry, psychology, counselling and community awareness programmes.</p></div>
 <div class="card"><h3>Renal and diabetes</h3><p>Dialysis, nephrology clinic, diabetes care and complication screening.</p></div>
 <div class="card"><h3>Outpatient and wards</h3><p>General and specialist clinics, medical, surgical and paediatric wards, ICU and theatres.</p></div>
-<div class="card"><h3>Diagnostics and pharmacy</h3><p>Laboratory, X-ray, ultrasound, CT scan and dispensing of essential medicines.</p></div>
+<div class="card"><h3>Diagnostics and pharmacy</h3><p>Laboratory, X-ray, ultrasound, CT scan, MRI scan and dispensing of essential medicines.</p></div>
 <div class="card"><h3>Blood transfusion, mortuary and research</h3><p>Blood unit, dignified mortuary services, and an infectious disease research centre.</p></div></div></div></section>
 
 <section class="alt" id="video"><div class="wrap"><h2>Walk through the hospital</h2>
@@ -118,8 +124,9 @@ footer{background:#0a2433;color:#b9cfd8;padding:36px 0;font-size:15px}footer a{c
 <section><div class="wrap"><h2>How it will look</h2>
 <p class="lead">Concept pictures of the planned campus.</p>
 <div class="gal">
-<figure><img src="media/hospital_entrance.jpg" alt="Concept: main entrance and plaza"><figcaption>Main entrance and plaza</figcaption></figure>
-<figure><img src="media/hospital_air_ambulance.jpg" alt="Concept: air ambulance landing at a helipad"><figcaption>Air ambulance and helipads</figcaption></figure>
+<figure><img src="media/hospital_entrance.jpg" alt="Concept: main entrance road leading to the hospital"><figcaption>Main entrance road</figcaption></figure>
+<figure><img src="media/hospital_air_ambulance.jpg" alt="Concept: air ambulance helicopter landed on a helipad"><figcaption>Air ambulance landed on a helipad</figcaption></figure>
+<figure><img src="media/hospital_ambulances.jpg" alt="Concept: road ambulances parked at the ambulance base"><figcaption>Road ambulances at the ambulance base</figcaption></figure>
 <figure><img src="media/hospital_masterplan.jpg" alt="Concept: numbered master plan of the campus"><figcaption>Master plan: roofs show the phase (teal phase one, blue phase two, violet phase three)</figcaption></figure></div>
 <p class="note">Concept illustrations for discussion only. They are not an architect's design or photographs. Final layout depends on the approved master plan.</p></div></section>
 
@@ -159,7 +166,7 @@ if(CONFIG.contactName){h+="<p><b>Contact:</b> "+esc(CONFIG.contactName)+"</p>";a
 if(CONFIG.phone){h+='<p><b>Phone:</b> <a style="color:#fff" href="tel:'+esc(CONFIG.phone.replace(/\s/g,""))+'">'+esc(CONFIG.phone)+"</a></p>";any=true}
 if(CONFIG.email){h+='<p><b>Email:</b> <a style="color:#fff" href="mailto:'+esc(CONFIG.email)+'">'+esc(CONFIG.email)+"</a></p>";any=true}
 if(CONFIG.address){h+="<p><b>Address:</b> "+esc(CONFIG.address)+"</p>";any=true}
-c.innerHTML=any?h:"<p>Contact and donation details will be published here.</p>";
+c.innerHTML=any?h:"<p>Contact and donation details will be published soon.</p>";
 var list=document.getElementById("script");NARR.forEach(function(n){var m=Math.floor(n[0]/60),s=n[0]%60;list.insertAdjacentHTML("beforeend","<li><b>"+m+":"+("0"+s).slice(-2)+"</b> "+esc(n[1])+"</li>")});
 var v=document.getElementById("vid"),now=document.getElementById("nowline"),btn=document.getElementById("voiceBtn"),voice=false,idx=-1,ss=window.speechSynthesis;
 if(!ss){btn.style.display="none"}
