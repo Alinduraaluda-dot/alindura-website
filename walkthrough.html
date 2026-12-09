@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walkthrough | Alindura Emergency Hospitals</title>
+<meta name="description" content="Video walkthrough and concept pictures of the planned Alindura hospital campus.">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css"></head><body>
+<div class="emerg" role="note"><b>Emergency today?</b> Call <a href="tel:999">999</a> or <a href="tel:112">112</a>. Alindura Emergency Hospitals is a planned hospital and is not yet open to patients.</div>
+<header><div class="wrap"><a href="index.html" class="brand" aria-label="Alindura Emergency Hospitals, home"><img src="media/icon.svg" alt="" width="45" height="50"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="vision.html">Vision</a><a href="services.html">Services</a><a href="walkthrough.html" aria-current="page">Walkthrough</a><a href="phases.html">Phases</a><a href="donor.html">Donor</a><a href="visitors.html">Visitors</a><a href="partner.html">Partner</a><a href="careers.html">Careers</a></nav></div></header>
+<main id="top">
+<div class="pagehero"><div class="wrap"><h1>Walk through the hospital</h1><p>A video tour and concept pictures of the planned campus.</p></div></div>
+<section class="alt" id="video"><div class="wrap">
+<p class="lead">A 2 minute 24 second walkthrough of the planned campus. It is a concept illustration, not an architect's design.</p>
+<div class="video"><video id="vid" controls preload="metadata" poster="media/hospital_aerial.jpg" playsinline><source src="media/alindura_walkthrough.mp4" type="video/mp4"><track kind="captions" src="media/narration.vtt" srclang="en" label="English" default>Your browser cannot play this video.</video></div>
+<div class="vbar"><button id="voiceBtn" aria-pressed="false">Voice narration: off</button><small>Uses your device's voice. Turn it on, then press play. The text is also shown below and as captions.</small></div>
+<div id="nowline" aria-live="polite">Press play to start the walkthrough.</div>
+<details style="margin-top:14px"><summary>Read the full narration</summary><ol id="script"></ol></details></div></section><section><div class="wrap"><h2>How it will look</h2>
+<p class="lead">Concept pictures of the planned campus.</p>
+<div class="gal">
+<figure><img src="media/hospital_entrance.jpg" alt="Concept: main entrance road leading to the hospital"><figcaption>Main entrance road</figcaption></figure>
+<figure><img src="media/hospital_air_ambulance.jpg" alt="Concept: air ambulance helicopter landed on a helipad"><figcaption>Air ambulance landed on a helipad</figcaption></figure>
+<figure><img src="media/hospital_ambulances.jpg" alt="Concept: road ambulances parked at the ambulance base"><figcaption>Road ambulances at the ambulance base</figcaption></figure>
+<figure><img src="media/hospital_masterplan.jpg" alt="Concept: numbered master plan of the campus"><figcaption>Master plan: roofs show the phase (teal phase one, blue phase two, violet phase three)</figcaption></figure></div>
+<p class="note">Concept illustrations for discussion only. They are not an architect's design or photographs. Final layout depends on the approved master plan.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="brand inv" style="margin-bottom:12px"><img src="media/icon.svg" alt="" width="40" height="44"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></div><p>Alindura Emergency Hospitals is a planned hospital. Pictures and the video are concept illustrations, not an architect's design. Costs, timelines and clinical service lists are draft estimates that are still to be verified and approved. Nothing on this page is medical advice. In an emergency call 999 or 112.</p><p><a href="index.html">Home</a> &middot; <a href="vision.html">Vision</a> &middot; <a href="services.html">Services</a> &middot; <a href="walkthrough.html">Walkthrough</a> &middot; <a href="phases.html">Phases</a> &middot; <a href="donor.html">Donor</a> &middot; <a href="visitors.html">Visitors</a> &middot; <a href="partner.html">Partner</a> &middot; <a href="careers.html">Careers</a></p><p>&copy; <span id="yr"></span> Alindura Emergency Hospitals</p></div></footer>
+<script src="site-config.js"></script>
+<script>
+(function(){
+document.getElementById("yr").textContent=new Date().getFullYear();
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var NARR=[[0, "Welcome to Alindura Emergency Hospitals: a planned fifteen hundred bed referral hospital in Kenya."], [7, "The site covers fifty acres and will be built in four phases over about eight years. Teal roofs are phase one, blue is phase two, and violet is phase three."], [19, "Visitors arrive by the main entrance road, into a plaza with administration, pharmacy, training and health records. Parking sits on both sides."], [34, "At the heart is a large outpatient reception that refers patients to every department, beside the clinics, the eye and dental centre, and free check-ups."], [42, "The emergency and trauma centre is open around the clock, with an ambulance bay, resuscitation, a trauma theatre, and the blood transfusion unit next door."], [52, "Four helipads let medical helicopters hand patients straight to the hospital, close to the ambulance and helicopter base, so that help reaches people faster, and no one dies because help came too late."], [68, "The cardiac and telemedicine centre will install and provide state-of-the-art devices to patients at risk of life-threatening conditions, such as a heart attack. The devices monitor them around the clock, and if a reading turns dangerous, the hospital is alerted at once and an ambulance or helicopter is sent."], [86, "The mortuary and forensic wing has its own discreet access, away from the wards and public routes, with private space for grieving families."], [96, "The cancer centre offers every service completely free of charge: screening, tests, chemotherapy, radiotherapy, surgery, medicines and palliative care, so no patient is turned away for money."], [108, "The infectious disease research centre is fenced and set apart, with biosafety laboratories."], [114, "Next: the mental health wing in gardens, the renal and diabetes unit, the central laundry, and the power, water and oxygen plant."], [125, "Staff live nearby in the welfare village: homes, a gym, supermarket, canteen, school and sports field."], [132, "Concept illustration only. Together, we can build a hospital where no one dies because help came too late or cost too much."]];
+var list=document.getElementById("script");NARR.forEach(function(n){var m=Math.floor(n[0]/60),s=n[0]%60;list.insertAdjacentHTML("beforeend","<li><b>"+m+":"+("0"+s).slice(-2)+"</b> "+esc(n[1])+"</li>")});
+var v=document.getElementById("vid"),now=document.getElementById("nowline"),btn=document.getElementById("voiceBtn"),voice=false,idx=-1,ss=window.speechSynthesis;
+if(!ss){btn.style.display="none"}
+function seg(t){var k=0;for(var i=0;i<NARR.length;i++)if(t>=NARR[i][0])k=i;return k}
+function say(k){if(!voice||!ss)return;var u=new SpeechSynthesisUtterance(NARR[k][1]);u.lang="en-GB";u.rate=1;ss.speak(u)}
+function upd(){var t=v.currentTime,k=seg(t);if(k!==idx){idx=k;now.textContent=NARR[k][1];say(k)}}
+btn.onclick=function(){voice=!voice;btn.setAttribute("aria-pressed",voice);btn.textContent="Voice narration: "+(voice?"on":"off");if(!voice&&ss)ss.cancel();else if(!v.paused){ss.cancel();say(seg(v.currentTime))}};
+v.addEventListener("timeupdate",upd);
+v.addEventListener("pause",function(){if(ss)ss.pause()});v.addEventListener("play",function(){if(ss&&ss.paused)ss.resume()});
+v.addEventListener("seeking",function(){if(ss)ss.cancel();idx=-1});
+v.addEventListener("ended",function(){idx=-1});
+})();
+</script>
+</body></html>

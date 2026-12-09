@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our donor | Alindura Emergency Hospitals</title>
+<meta name="description" content="Alivic Financial Investments, founding donor, directs 80% of its company proceeds to the Hospital Trust Fund.">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css"></head><body>
+<div class="emerg" role="note"><b>Emergency today?</b> Call <a href="tel:999">999</a> or <a href="tel:112">112</a>. Alindura Emergency Hospitals is a planned hospital and is not yet open to patients.</div>
+<header><div class="wrap"><a href="index.html" class="brand" aria-label="Alindura Emergency Hospitals, home"><img src="media/icon.svg" alt="" width="45" height="50"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="vision.html">Vision</a><a href="services.html">Services</a><a href="walkthrough.html">Walkthrough</a><a href="phases.html">Phases</a><a href="donor.html" aria-current="page">Donor</a><a href="visitors.html">Visitors</a><a href="partner.html">Partner</a><a href="careers.html">Careers</a></nav></div></header>
+<main id="top">
+<section class="donor" id="donor"><div class="wrap">
+<h2>Our donor: Alivic Financial Investments</h2>
+<p class="lead">Alivic Financial Investments, a Nairobi-based investment company, is the first donor to Alindura Emergency Hospitals. It intends to direct <b>80% of the company's proceeds</b> to the Hospital Trust Fund, to fuel the hospital's operations.</p>
+<div class="dgrid"><div>
+<div class="dbadge"><img src="media/alivic-logo.png" alt="" width="48" height="48"><div>Alivic Financial Investments<small>Founding donor, Nairobi, Kenya</small></div></div>
+<div class="pct"><b>80%</b><span>of the company's proceeds are directed to the Hospital Trust Fund</span></div>
+<p>"Company proceeds" means the company's own share of trading profit, its fee income. It is counted each calendar year, and the company intends to give not less than USD 1,000,000 in any year, if that is higher.</p>
+<ul class="tick" style="margin-top:10px">
+<li>Investors keep their own profit share. The donation comes only from the company's share.</li>
+<li>The Trust Fund exists to keep the hospital running, so free care can continue year after year.</li>
+<li>Donations are recorded and reported openly to partners and the public.</li></ul>
+</div><div>
+<ol class="flow">
+<li><b>Alivic earns its fee income</b><span>From managed trading on behalf of its investors.</span></li>
+<li><b>80% goes to the Hospital Trust Fund</b><span>Every calendar year, from the company's own share.</span></li>
+<li><b>The Trust Fund fuels operations</b><span>It supports running costs such as staff, medicines and supplies, emergency and ambulance services, free deliveries and free cancer care.</span></li></ol>
+<div class="dpanel" id="dlive" hidden><h3>Donations received so far</h3><div id="dlivebody"></div></div>
+</div></div>
+<p class="dnote">This is the company's intention, not a guarantee. Trading carries risk, so the amount donated each year depends on results. It is not an offer to invest and not a promise of any return.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="brand inv" style="margin-bottom:12px"><img src="media/icon.svg" alt="" width="40" height="44"><span class="bt"><b>ALINDURA</b><span>EMERGENCY HOSPITALS</span></span></div><p>Alindura Emergency Hospitals is a planned hospital. Pictures and the video are concept illustrations, not an architect's design. Costs, timelines and clinical service lists are draft estimates that are still to be verified and approved. Nothing on this page is medical advice. In an emergency call 999 or 112.</p><p><a href="index.html">Home</a> &middot; <a href="vision.html">Vision</a> &middot; <a href="services.html">Services</a> &middot; <a href="walkthrough.html">Walkthrough</a> &middot; <a href="phases.html">Phases</a> &middot; <a href="donor.html">Donor</a> &middot; <a href="visitors.html">Visitors</a> &middot; <a href="partner.html">Partner</a> &middot; <a href="careers.html">Careers</a></p><p>&copy; <span id="yr"></span> Alindura Emergency Hospitals</p></div></footer>
+<script src="site-config.js"></script>
+<script>
+(function(){
+document.getElementById("yr").textContent=new Date().getFullYear();
+(function(){if(!/^https:\/\/script\.google\.com\//.test(CONFIG.alivicUrl||""))return;
+fetch(CONFIG.alivicUrl+(CONFIG.alivicUrl.indexOf("?")<0?"?":"&")+"public=1",{redirect:"follow"}).then(function(r){return r.json()}).then(function(d){
+if(!d||!d.ok)return;var usd=function(n){return"USD "+Math.round(Number(n)||0).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",")};
+var cur=(d.years||[]).filter(function(y){return y.pledge>0})[0],p=cur&&cur.pledge?Math.min(100,Math.round(cur.donated/cur.pledge*100)):0;
+var h='<div class="live"><div><small>Total received</small><b>'+usd(d.donated)+'</b></div>';
+if(cur)h+='<div><small>'+cur.y+' commitment</small><b>'+p+'%</b><div class="lbar"><i style="width:'+p+'%"></i></div></div>';
+h+='</div>';document.getElementById("dlivebody").innerHTML=h;document.getElementById("dlive").hidden=false},function(){})})();
+})();
+</script>
+</body></html>
