@@ -63,9 +63,9 @@ if(!d.country){show("Please choose your country.");sel.focus();return}
 if(!d.place){show("Please enter your city or state.");f.elements.place.focus();return}
 if(!d.area){show("Please choose the area you are interested in.");f.elements.area.focus();return}
 if(!d.consent){show("Please tick the box to agree that we may keep your details.");return}
-var url=CONFIG.inquiryUrl||CONFIG.alivicUrl;
-if(!/^https:\/\/script\.google\.com\//.test(url||"")){show("The form is not switched on yet. Please try again later.");return}
-btn.disabled=true;btn.textContent="Sending...";box.innerHTML="";
+var plat=String(CONFIG.platformUrl||"").replace(/\/+$/,""),url=plat?plat+"/api/public/career":(CONFIG.inquiryUrl||CONFIG.alivicUrl);
+if(plat?!/^https:\/\//.test(plat):!/^https:\/\/script\.google\.com\//.test(url||"")){show("The form is not switched on yet. Please try again later.");return}
+btn.disabled=true;btn.textContent="Sending...";box.innerHTML="";if(plat)show("Sending... this can take up to a minute if the system was asleep.",true);
 fetch(url,{method:"POST",redirect:"follow",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){
  if(r&&r.ok){f.reset();show("Thank you. Your details were received. We will contact you when recruitment opens for your area.",true)}else show(esc((r&&r.error)||"Sorry, we could not send your details. Please try again."))
 },function(){show("Sorry, we could not send your details. Please check your connection and try again.")}).then(function(){btn.disabled=false;btn.textContent="Send my details"});
