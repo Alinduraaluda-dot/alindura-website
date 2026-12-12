@@ -43,4 +43,22 @@ v.addEventListener("seeking",function(){if(ss)ss.cancel();idx=-1});
 v.addEventListener("ended",function(){idx=-1});
 })();
 </script>
+<script>
+(function(){
+var imgs=document.querySelectorAll(".gal img");if(!imgs.length)return;
+var ov=document.createElement("div");ov.className="lb";ov.setAttribute("role","dialog");ov.setAttribute("aria-label","Enlarged picture");ov.hidden=true;
+ov.innerHTML='<div class="lbbar"><span class="lbcap"></span><span><button type="button" class="lbz">Zoom in</button><a class="lbo" target="_blank" rel="noopener">Open full size</a><button type="button" class="lbx" aria-label="Close">Close &#10005;</button></span></div><div class="lbbox"><img alt=""></div>';
+document.body.appendChild(ov);
+var im=ov.querySelector("img"),box=ov.querySelector(".lbbox"),z=ov.querySelector(".lbz"),zoomed=false;
+function setZ(on){zoomed=on;box.className="lbbox"+(on?" zoom":"");z.textContent=on?"Fit to screen":"Zoom in"}
+function open(src,alt,cap){im.src=src;im.alt=alt;ov.querySelector(".lbcap").textContent=cap||"";ov.querySelector(".lbo").href=src;setZ(false);ov.hidden=false;document.body.style.overflow="hidden";ov.querySelector(".lbx").focus()}
+function close(){ov.hidden=true;im.removeAttribute("src");document.body.style.overflow=""}
+imgs.forEach(function(i){i.tabIndex=0;i.title="Click to enlarge";var f=i.closest("figure"),c=f&&f.querySelector("figcaption");
+ function go(){open(i.currentSrc||i.src,i.alt,c?c.textContent:"")}
+ i.addEventListener("click",go);i.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+z.onclick=function(){setZ(!zoomed)};im.onclick=function(){setZ(!zoomed)};
+ov.querySelector(".lbx").onclick=close;ov.addEventListener("click",function(e){if(e.target===ov||e.target===box)close()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!ov.hidden)close()});
+})();
+</script>
 </body></html>
